@@ -1,0 +1,4 @@
+# Cursor Rules for this project
+
+This is a Docker-based VNC/desktop environment project, not a PHP/Composer project.
+While PHP is installed in the container, this project does not use Composer.
